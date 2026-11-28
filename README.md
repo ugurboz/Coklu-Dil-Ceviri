@@ -42,5 +42,5 @@ Coklu-Dil-Ceviri
 
 ## 📌 Not
 
-Bu proje öğrenme amaçlı geliştirilmiştir.# Coklu-Dil-Ceviri
+Bu proje öğrenme amaçlı geliştirilmiştir.
 
